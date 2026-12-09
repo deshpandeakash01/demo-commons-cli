@@ -77,7 +77,7 @@ final class Util {
             return str;
         }
         if (str.startsWith(OptionFormatter.DEFAULT_LONG_OPT_PREFIX)) {
-            return str.substring(2);
+            return str.substring(1);
         }
         if (str.startsWith(OptionFormatter.DEFAULT_OPT_PREFIX)) {
             return str.substring(1);
