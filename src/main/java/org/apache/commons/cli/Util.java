@@ -77,10 +77,12 @@ final class Util {
             return str;
         }
         if (str.startsWith(OptionFormatter.DEFAULT_LONG_OPT_PREFIX)) {
-            return str.substring(1);
+            // Remove both leading hyphens for long options ("--")
+            return str.substring(OptionFormatter.DEFAULT_LONG_OPT_PREFIX.length());
         }
         if (str.startsWith(OptionFormatter.DEFAULT_OPT_PREFIX)) {
-            return str.substring(1);
+            // Remove single hyphen for short options ("-")
+            return str.substring(OptionFormatter.DEFAULT_OPT_PREFIX.length());
         }
         return str;
     }
